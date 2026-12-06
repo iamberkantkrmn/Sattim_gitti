@@ -78,7 +78,8 @@ nav .grow{flex:1}
 .cathead .ci{width:46px;height:46px;background:var(--sun)}
 .pvhead h1{flex:1;overflow-wrap:break-word}
 .pvtop{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:2px 0 16px}.pvtop .backcats{margin:0}
-#editTab{flex:none;min-height:44px;padding:0 14px;font-size:14px;box-shadow:2px 2px 0 var(--edge)}
+#editTab{flex:none;min-height:44px;padding:0 6px;font-size:14px;font-weight:500;background:none;border:0;box-shadow:none;color:var(--soft);text-decoration:underline}
+#editTab:hover:not(:disabled){transform:none;box-shadow:none;color:var(--ink,inherit)}
 /* ekran başlığının altındaki kısa yönlendirme: sarı ok rozeti + soluk tek satır */
 .hint{display:flex;align-items:center;gap:8px;margin:10px 0 16px;font-size:15px;font-weight:500;color:var(--soft);line-height:1.3}
 .hint:before{content:"→";flex:none;display:grid;place-items:center;width:20px;height:20px;border-radius:50%;background:var(--sun);color:var(--sunInk);border:2px solid var(--edge);font:700 12px/1 Rubik,sans-serif}
@@ -104,7 +105,12 @@ nav>button{background:#fff;color:var(--sunInk);min-height:36px;padding:0 12px;fo
 .pack:hover{transform:translate(-2px,-2px) rotate(-.6deg)}
 .pack .no{font-family:Bungee,sans-serif;color:var(--c);font-size:20px;line-height:1;flex:none;width:34px}
 .pack b{font-size:16px;line-height:1.25;flex:1;min-width:0}.pack small{color:var(--soft);font-size:13px;flex:none}
-.pack .ed{position:absolute;top:50%;right:10px;transform:translateY(-50%);min-height:36px;width:36px;padding:0;font-size:15px;box-shadow:2px 2px 0 var(--edge)}
+.pack{padding-right:10px}
+.pacts{flex:none;display:flex;align-items:center;gap:4px}
+.pack .play{min-height:40px;padding:0 14px;font-size:14px;font-weight:700;background:var(--sun);color:var(--sunInk);box-shadow:2px 2px 0 var(--edge);white-space:nowrap}
+.pack .ed{min-height:40px;width:32px;padding:0;font-size:15px;background:none;border:0;box-shadow:none;color:var(--soft);opacity:.7}
+.pack .ed:hover:not(:disabled){transform:none;box-shadow:none;opacity:1}
+.pinfo{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}.pinfo b{flex:none}
 .pack.add{justify-content:center;background:var(--bg2);border-style:dashed;color:var(--soft);min-height:52px;padding:10px 16px;box-shadow:none}
 .pack.add:before{display:none}
 /* mod paneli */
@@ -143,6 +149,11 @@ body.inmenu .wrap{padding-top:14px}
 .qs{text-align:center}.qs svg{max-height:190px;margin:10px 0 14px}.qs h2{margin:4px 0}.qs p{font-size:17px;margin:6px auto 14px;max-width:36ch}
 .qdots{display:flex;gap:8px;justify-content:center;margin:6px 0 14px}.qdots span{width:10px;height:10px;border-radius:50%;border:2px solid var(--edge)}.qdots span.on{background:var(--sun);width:26px;border-radius:6px}
 .qs .row{justify-content:center}
+.intro{text-align:center}.intro h2{margin:4px 0 8px}.intro .lead{font-size:17px;margin:0 auto 16px;max-width:40ch;line-height:1.45}.intro .row{justify-content:center}
+.ifacts{list-style:none;padding:0;margin:0 0 12px;display:grid;gap:10px;text-align:left}
+.ifacts li{display:flex;gap:12px;align-items:flex-start;background:var(--card);border:2.5px solid var(--edge);border-radius:12px;padding:10px 12px}
+.ifacts i{flex:none;width:34px;height:34px;border-radius:50%;background:var(--sun);color:var(--sunInk);border:2.5px solid var(--edge);display:grid;place-items:center;font:400 16px Bungee,sans-serif;font-style:normal}
+.ifacts span{display:flex;flex-direction:column;gap:2px;font-size:14.5px;line-height:1.4;color:var(--soft)}.ifacts b{color:var(--ink,inherit);font-size:16px}
 .howbox{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-top:22px;background:var(--card);border:2.5px solid var(--edge);border-radius:14px;padding:14px 16px;box-shadow:var(--sh);max-width:860px}
 .howbox div{flex:1;min-width:240px}
 .guide h3{font-family:Bungee,sans-serif;font-weight:400;font-size:17px;margin:20px 0 6px}
@@ -308,7 +319,7 @@ body.ingame .wrap{padding-top:14px;padding-bottom:calc(var(--barH,64px) + 24px)}
 .tk{display:flex;width:max-content;align-items:center;white-space:nowrap;animation:tick 80s linear infinite}
 .tk .tg{position:relative;margin-right:10px;padding:5px 11px 5px 22px;background:var(--tag);border:2px solid var(--edge);border-radius:8px;font-size:14px;font-weight:700;line-height:1.2}
 .tk .tg:before{content:"";position:absolute;left:7px;top:50%;width:7px;height:7px;margin-top:-5.5px;border-radius:50%;background:var(--card);border:2px solid var(--edge)}
-.ticker:hover .tk{animation-play-state:paused}
+.ticker{pointer-events:none;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
 @keyframes tick{to{transform:translateX(-50%)}}
 @media(max-width:600px){
  .quick{margin-top:20px}.qh{font-size:16px}
@@ -372,7 +383,7 @@ body.ingame .wrap{padding-top:14px;padding-bottom:calc(var(--barH,64px) + 24px)}
     <div class="cats" id="tabs"></div>
     </div>
     <div id="packView" class="hide">
-    <div class="pvtop"><button class="backcats" id="backCats">← Kategoriler</button><button id="editTab" title="Kategoriyi düzenle" aria-label="Kategoriyi düzenle">✎ Düzenle</button></div>
+    <div class="pvtop"><button class="backcats" id="backCats">← Kategoriler</button><button id="editTab" title="Kategoriyi düzenle" aria-label="Kategoriyi düzenle">✎ Kategoriyi düzenle</button></div>
     <div class="pvhead"><i class="ci" id="pvIco" aria-hidden="true"></i><h1 id="tabTitle"></h1></div>
     <p class="hint" id="packHint">Bir pakete dokun, oyun hemen başlasın.</p>
     <p class="muted hide" id="tabDesc" style="margin:6px 0 0"></p>
@@ -439,7 +450,7 @@ const KEY='acikartirma-v2';
 const uid=()=>Math.random().toString(36).slice(2,9);
 const P=(name,lines)=>({id:uid(),name,items:lines.map(l=>{const i=l.indexOf('|');return i<0?{n:l.trim(),h:''}:{n:l.slice(0,i).trim(),h:l.slice(i+1).trim()}})});
 
-const CONTENT_VER=33;
+const CONTENT_VER=35;
 const OLD_DEFAULTS=['Öğrenci Hayatı','Karışık Yıldızlar 1','Karışık Yıldızlar 2','Karışık Yıldızlar 3','Karışık Yıldızlar 4','Efsaneler ve Ortalamalar',"Süper Lig'e Uğrayanlar",'Premier Lig Hatırası','Gün Tabağı','Pizza Çeşitleri','Araba Markaları','İstanbul Üniversiteleri','Anadolu Üniversiteleri','YTÜ Bölümleri','Gün Tabağı: Tuzlular','Gün Tabağı: Tatlılar','Avrupa Ülkeleri','Asya Ülkeleri','Amerika ve Afrika','Kadın Türk Ünlüler','Erkek Türk Ünlüler','Şampiyonlar Ligi Kazananlar 1','Şampiyonlar Ligi Kazananlar 2','Şampiyonlar Ligi Kazanamayanlar','Premier Lig Kazananlar','Premier Lig Kazanamayanlar','Dünya Kupası Kazananlar','Dünya Kupası Kazanamayanlar','EURO Kazananlar','Ballon d\'Or Kazananlar','Süper Lig Şampiyonları','Süper Lig Kazanamayanlar','Avrupa\'daki Türkler'];
 const DEFAULT=()=>({ver:CONTENT_VER,unis:["YTÜ", "İTÜ", "Boğaziçi", "ODTÜ", "Bilkent", "Hacettepe", "Koç", "Sabancı"],tabs:[
  {id:uid(),name:'Yemeğini İnşa Et',unit:'yemek',desc:'Herkes kendi menüsünü kurar; en iyi sofrayı kuran kazanır.',packs:[
@@ -743,6 +754,16 @@ const DEFAULT=()=>({ver:CONTENT_VER,unis:["YTÜ", "İTÜ", "Boğaziçi", "ODTÜ"
   P('Kurtlar Vadisi',["Polat Alemdar | Yeraltına sızan ajan","Memati Baş | Polat'ın sağ kolu","Abdülhey Çoban | Memati'nin ayrılmaz yoldaşı","Süleyman Çakır","Aslan Akbey","Hüsrev Ağa","Laz Ziya","Elif Eylül","Güllü Erhan"])]},
  {id:uid(),name:'Sosyal Medya',unit:'uygulama',desc:'Herkes kendi telefonunu kurar: hangi uygulamalar kalır?',packs:[
   P('Sosyal Medya Uygulamaları',["Instagram | Fotoğraf ve hikâyeler", "TikTok | Kısa dikey videolar", "YouTube | Video platformu", "X (Twitter) | 280 karakterlik paylaşımlar", "WhatsApp | Mesajlaşma uygulaması", "Messenger | Facebook'un mesajlaşması", "Telegram | Kanallar ve gruplar", "Snapchat | Kaybolan fotoğraflar", "Facebook | Eski toprak sosyal ağ", "LinkedIn | İş ve kariyer ağı", "Pinterest | Fikir panoları", "Reddit | Topluluk forumları", "Discord | Sesli sohbet ve sunucular", "Twitch | Canlı yayın", "Kick | Canlı yayın platformu", "Threads | Instagram'ın yazı uygulaması", "Tumblr | Blog ve gif kültürü", "BeReal | Günde bir anlık fotoğraf", "Spotify | Müzik ve podcast", "Ekşi Sözlük | Başlık ve entryler", "Tinder | Kaydır ve eşleş", "Bumble | İlk mesajı kadın atar", "Vine | 6 saniyelik videolar, kapandı"])]},
+ {id:uid(),name:'Ev Eşyaları',unit:'eşya',desc:'Herkes kendi evini döşer: en güzel evi kim kuracak?',packs:[
+  P('Mobilyalar',["Köşe koltuk | Bütün aile sığar","Berjer | Tek kişilik keyif koltuğu","Tekli puf","Çekyat | Misafir gelince yatak olur","Yemek masası","Sehpa","Kitaplık","TV ünitesi","Gardırop","Çift kişilik yatak","Ranza","Çalışma masası","Oyuncu koltuğu","Şifonyer","Komodin","Vestiyer","Ayakkabılık","Konsol","Salıncaklı koltuk","Bambu sandalye","Hamak","Bar taburesi","Masaj koltuğu","Su yatağı","Armut koltuk","Büfe | Babaannelerin gümüş takımlarını sakladığı"]),
+  P('Mutfak Aletleri',["Çay makinesi","Türk kahvesi makinesi","Espresso makinesi","Airfryer","Tost makinesi","Blender","Mikser","Mutfak robotu","Ekmek kızartma makinesi","Düdüklü tencere","Döküm tava","Waffle makinesi","Mısır patlatma makinesi","Su ısıtıcısı","Mikrodalga","Ekmek yapma makinesi","Dondurma makinesi","Meyve sıkacağı","Semaver","Çaydanlık","Kavanoz açacağı","Sarımsak ezici","Elektrikli ızgara","Fondü seti","Yumurta haşlama makinesi"]),
+  P('Beyaz Eşya ve Elektronik',["Buzdolabı","Çamaşır makinesi","Bulaşık makinesi","Kurutma makinesi","Fırın","Derin dondurucu","Klima","Robot süpürge","Dikey süpürge","Ütü","Buharlı ütü","Televizyon","Projeksiyon","Ses sistemi","Oyun konsolu","Akıllı hoparlör","Hava temizleyici","Nem alma cihazı","Şofben","Kombi","Elektrikli soba","Vantilatör","Saç kurutma makinesi","Akıllı ampul"]),
+  P('Dekorasyon',["Halı","Perde","Avize","Lambader","Ayna","Duvar saati","Tablo","Saksı bitkisi","Akvaryum","Mum seti","Yastık kılıfları","Battaniye","Vazo","Şömine","Plak çalar","Kristal biblo","Nazarlık","Duvar halısı","Neon tabela","Led şerit","Kuş kafesi","Dantel örtü","Dünya küresi","Kum saati"]),
+  P('Gereksiz Ev Eşyaları',["Sadece misafir gelince açılan oda","Hiç kullanılmayan fondü seti","Poşet içinde poşet dolu çekmece","Kumandası kayıp klima","Kablosu olmayan şarj aleti","Salondaki naylonlu koltuk","Eski telefon kutuları","Biri gelir diye saklanan reçel kavanozları","Bozuk ama atılamayan saat","Duvarda asılı kalmış eski takvim","Kullanılmayan koşu bandı | Askılık olarak kullanılır","Dekoratif ama kokusuz mum","Tek kalmış çay bardağı","Annenin 'misafirlik' tabakları","Sadece bayramda çıkan likör takımı","Çekmecede birikmiş anahtarlar","Yarım kalmış puzzle","Karton kutudaki kablolar"])]},
+ {id:uid(),name:'Süper Güçler',unit:'güç',desc:'Herkes kendi süper kahramanını kurar: hangi güçlerle en güçlü kahraman çıkar?',packs:[
+  P('Süper Güçler',["Uçmak | Gökyüzünde istediğin yere süzül","Görünmezlik | İstediğin an kimse seni göremez","Zamanı durdurmak | Herkes donar, sen hareket edersin","Işınlanmak | Gözünü kapat, istediğin yerdesin","Zihin okumak | Herkesin aklından geçeni duyarsın","Telekinezi | Nesneleri düşünce gücüyle oynatırsın","Süper güç | Arabaları tek elle kaldırırsın","Süper hız | Işık gibi koşarsın","Ölümsüzlük | Hiç yaşlanmaz, hiç ölmezsin","İyileşme | Her yara saniyeler içinde kapanır","Şekil değiştirmek | İstediğin kişinin kılığına girersin","Zamanda yolculuk | Geçmişe ve geleceğe gidebilirsin","Geleceği görmek | Yarın ne olacağını bilirsin","Ateş kontrolü | Alevleri yönetirsin","Buz kontrolü | Her şeyi dondurursun","Hava durumunu yönetmek | Yağmur, rüzgâr, şimşek senin elinde","Röntgen bakışı | Duvarların ardını görürsün","Hayvanlarla konuşmak | Kediler sana dert yanar","Tüm dilleri konuşmak | Dünyadaki her dili anında bilirsin","Klonlanmak | Kendinin kopyalarını çıkarırsın","Küçülmek | Karınca boyutuna inersin","Duvarlardan geçmek | Katı cisimler seni durduramaz","Elektrik üretmek | Parmak uçlarından şimşek çakar","Su altında nefes almak | Okyanus senin evin","Güç kopyalamak | Dokunduğun kişinin gücünü alırsın","Dahi zekâ | Her problemi saniyede çözersin","Uykuya ihtiyaç duymamak | Günün 24 saati senin","Şans | Ne yaparsan yolunda gider"]),
+  P('Gereksiz Süper Güçler',["Yalnızca salı günleri uçmak","Görünmez olmak ama sadece gözlerin kapalıyken","Her mikrodalganın kaç saniye kaldığını bilmek","Kırmızı ışıkları 1 saniye erken yeşile çevirmek","Muzları 3 gün geç kararmaya zorlamak","Kalemin kapağını hiç kaybetmemek","Telefon şarjını her zaman %17 tutmak","Kimsenin duymadığı bir sesle ıslık çalmak","Asansörün hangi kata gittiğini önceden bilmek","Çorabın tekini her zaman bulmak","Herkesin doğum gününü hatırlamak ama kendininkini unutmak","Kulaklık kablosunu hiç dolaştırmamak","Sadece soğumuş çayı ısıtabilmek","Kaybolan uzaktan kumandayı 5 dakikada bulmak","Dondurmanın beyin dondurmasından bağışık olmak","Kedileri kendine çekmek ama sevememek","Toplu taşımada hep cam kenarı bulmak","Bir kez hapşırınca durmayı bilmek","Saatin kaç olduğunu 5 dakika yanılarak tahmin etmek","Bozuk parayı hep tura getirmek"]),
+  P('Süper Kahramanlar',["Superman | Kripton'dan gelen, kırmızı pelerinli","Batman | Gücü yok, parası ve aletleri var","Örümcek Adam | Duvarlara tırmanan, ağ atan genç","Iron Man | Zırhlı milyarder dâhi","Thor | Çekiciyle şimşek çağıran Asgard tanrısı","Hulk | Sinirlenince yeşil deve dönüşen","Kaptan Amerika | Kalkanıyla savaşan süper asker","Wonder Woman | Gerçek kementli Amazon savaşçısı","Flash | Dünyanın en hızlı adamı","Aquaman | Denizlerin kralı","Wolverine | Pençeli, kendini iyileştiren mutant","Doctor Strange | Zamanı büken büyücü","Black Panther | Wakanda'nın kralı","Black Widow | Süper gücü olmayan casus","Deadpool | Dördüncü duvarı yıkan geveze","Ant-Man | Karınca boyutuna inen","Scarlet Witch | Gerçekliği büken cadı","Hawkeye | Ok ve yaydan şaşmayan","Green Lantern | Yüzüğüyle her şeyi yaratan","Groot | Sadece 'Ben Groot' diyen ağaç","Kara Murat | Bizim tek kişilik ordumuz","Tarkan (çizgi roman) | Kurtla gezen Hun savaşçısı"])]},
  {id:uid(),name:'Motorlu Araçlar',unit:'araç',desc:'Arabalar ve diğer motorlu araçlar.',packs:[
   P('Araba Markaları',['Toyota','Dacia','BMW','Lada','Mercedes-Benz','Tofaş','Porsche','Fiat','Tesla','Renault','Ferrari','Hyundai',"Audi","Volvo","Skoda","Peugeot","Citroën","Opel","Kia","Nissan","Mazda","Suzuki","Jeep","Land Rover","Lamborghini","Bugatti","TOGG","Chery","BYD","Proton","SsangYong","Seat","Mini","Alfa Romeo","Maserati","Rolls-Royce"])]}],
  set:{players:['Yarışmacı 1','Yarışmacı 2'],budget:20,limit:5}});
@@ -824,8 +845,10 @@ const ICONS={
   phone:SVG('<rect x="11" y="4" width="18" height="32" rx="4" fill="#fff"/><path d="M17 31h6"/><path d="M20 24s-6-3.5-6-7.5a3 3 0 0 1 6-1 3 3 0 0 1 6 1c0 4-6 7.5-6 7.5z" fill="#ff5a36" stroke-width="2"/>'),
   car:SVG('<path d="M4 28v-7l3-1 4-7h17l5 7 3 1v7z" fill="#fff"/><path d="M13 15h5v5h-8zM21 15h6l3 5h-9z" fill="#9fdcff" stroke-width="2"/><circle cx="12" cy="28" r="4" fill="#15121a"/><circle cx="29" cy="28" r="4" fill="#15121a"/>'),
   tag:SVG('<path d="M6 7h16l12 12-14 14L6 20z" fill="#fff3c4"/><circle cx="13" cy="14" r="2.5"/>'),
+  bolt:SVG('<path d="M23 4 9 22h10l-3 14 15-19H21z" fill="#ffd23f"/>'),
+  house:SVG('<path d="M5 19 20 6l15 13"/><path d="M9 16v18h22V16" fill="#fff"/><rect x="16" y="23" width="8" height="11" fill="#ff5a36"/><rect x="25" y="8" width="4" height="7" fill="#ffd23f"/>'),
   pie:SVG('<circle cx="20" cy="20" r="15" fill="#fff"/><path d="M20 5v15l11 9"/><circle cx="14" cy="16" r="2.5" fill="#ff5a36" stroke="none"/><circle cx="24" cy="13" r="2.5" fill="#ff5a36" stroke="none"/><circle cx="19" cy="28" r="2.5" fill="#ff5a36" stroke="none"/>')};
-const ICON_WORDS=[['food',['yemek','yemeğ','tatlı','içecek','mutfak']],['ball',['futbol','spor','maç']],['star',['ünlü','yıldız','youtuber']],['globe',['ülke','şehir','dünya']],['uni',['üniversite','okul','fakülte','bölüm']],['glasses',['hayat','tarz','marka','moda']],['clap',['dizi','film','sinema']],['phone',['sosyal','uygulama','medya','telefon']],['car',['motor','araç','araba']]];
+const ICON_WORDS=[['food',['yemek','yemeğ','tatlı','içecek','mutfak']],['ball',['futbol','spor','maç']],['star',['ünlü','yıldız','youtuber']],['globe',['ülke','şehir','dünya']],['uni',['üniversite','okul','fakülte','bölüm']],['glasses',['hayat','tarz','marka','moda']],['clap',['dizi','film','sinema']],['phone',['sosyal','uygulama','medya','telefon']],['car',['motor','araç','araba']],['bolt',['güç','kahraman']],['house',['eşya','mobilya','dekor']]];
 const catIcon=t=>{if(!t)return ICONS.tag;if(t.scope&&t.scope!=='genel')return ICONS.uni;
   const n=(String(t.name||'')+' '+String(t.unit||'')).toLocaleLowerCase('tr');const f=ICON_WORDS.find(([,ws])=>ws.some(w=>n.includes(w)));return ICONS[f?f[0]:'tag']};
 const CATC=['#ff5a36','#2e6bff','#16a065','#8f5cff'];
@@ -844,7 +867,7 @@ function renderMenu(){
   $('editTab').classList.remove('hide');
   const t=tab();$('packHint').textContent=t.packs.length?'Bir pakete dokun, oyun hemen başlasın.':'+ Yeni paket ile ilk paketini ekle.';$('pvIco').innerHTML=catIcon(t);$('pvIco').style.setProperty('--cb',CATC[Math.max(0,visIdx().indexOf(curTab))%4]);$('hideNames').checked=!!DB.set.hidden;$('hideWrap').classList.toggle('hide',!isFootball(t));$('tabTitle').textContent=t.name;$('tabDesc').textContent=t.desc||'';
   $('packs').innerHTML=t.packs.map((p,i)=>{const hid=p.items.some(x=>x.h);
-    return `<div class="pack" role="button" tabindex="0" data-p="${i}"><span class="no">${pad(i+1)}</span><b>${esc(p.name)}</b><small>${p.items.length} ${esc(p.u||t.unit||'madde')}${p.items.length<DB.set.players.length*DB.set.limit?` · herkes ${Math.max(1,Math.floor(p.items.length/DB.set.players.length))} alır`:''}${hid&&isFootball(t)?(DB.set.hidden?' · gizli':' · ipuçlu'):''}</small><button class="ed" data-e="${i}" aria-label="${esc(p.name)} düzenle">✎</button></div>`}).join('')
+    return `<div class="pack" role="button" tabindex="0" data-p="${i}"><span class="no">${pad(i+1)}</span><span class="pinfo"><b>${esc(p.name)}</b><small>${p.items.length} ${esc(p.u||t.unit||'madde')}${p.items.length<DB.set.players.length*DB.set.limit?` · herkes ${Math.max(1,Math.floor(p.items.length/DB.set.players.length))} alır`:''}${hid&&isFootball(t)?(DB.set.hidden?' · gizli':' · ipuçlu'):''}</small></span><span class="pacts"><button class="play" tabindex="-1" aria-hidden="true">▶ Oynat</button><button class="ed" data-e="${i}" title="Paketi düzenle" aria-label="${esc(p.name)} düzenle">✎</button></span></div>`}).join('')
     +`<button class="pack add" data-new="1">+ Yeni paket</button><button class="pack add" data-import="1">Kodla ekle</button>`;
 }
 $('packs').addEventListener('click',e=>{const el=e.target;
@@ -985,6 +1008,19 @@ function openQuick(){let k=0;const draw=()=>{const[t,d,v]=QSTEPS[k],last=k===QST
   $('qNext').onclick=()=>{if(last)return close();k++;draw()};if(k)$('qPrev').onclick=()=>{k--;draw()};if(last)$('qMore').onclick=e=>{e.preventDefault();openGuide()}};
   try{localStorage.setItem(KEY+'-seen','1')}catch(_){};draw()}
 $('howOpen').onclick=openQuick;$('guideOpen').onclick=openGuide;
+/* ilk açılış: "Sattım Gitti nedir?" tanıtımı */
+function openIntro(){
+  modal(`<div class="intro"><p class="muted" style="margin:0;font-size:14px">Hoş geldin!</p><h2>Sattım Gitti nedir?</h2>
+  <p class="lead">Arkadaşlarınla tek ekrandan oynanan bir <b>açık artırma oyunu</b>. Futbolcular, yemekler, diziler, kampüs mekânları… Hepsi mezatta, en yüksek teklif kazanır.</p>
+  <ul class="ifacts">
+    <li><i>₺</i><span><b>Herkes eşit başlar</b>Her yarışmacının bütçesi aynı. Parayı nereye harcayacağın tamamen sana kalmış.</span></li>
+    <li><i>!</i><span><b>Tuzaklara dikkat</b>İyi maddelerin arasında bilerek zayıf seçenekler var. Her teklife atlama.</span></li>
+    <li><i>★</i><span><b>En iyi seti kur</b>Mezat bitince kimin setinin en iyi olduğuna hep birlikte karar verirsiniz.</span></li>
+  </ul>
+  <p class="muted" style="font-size:14px;margin:4px 0 14px">Kurulum yok, üyelik yok. Telefon sunucuda durur, teklifler sesli verilir.</p>
+  <div class="row"><button id="iHow">Nasıl oynanır?</button><button class="pri" data-close>Hadi başlayalım!</button></div></div>`);
+  $('iHow').onclick=openQuick;
+  try{localStorage.setItem(KEY+'-seen','1')}catch(_){}}
 function openTabEditor(){
   const t=tab();
   modal(`<h2>Kategoriyi düzenle</h2>
@@ -1233,7 +1269,7 @@ function show(){
     try{window.scrollTo(0,0)}catch(_){}}
 }
 show();
-try{if(!G&&!localStorage.getItem(KEY+'-seen'))setTimeout(openQuick,350)}catch(_){}
+try{if(!G&&!localStorage.getItem(KEY+'-seen'))setTimeout(openIntro,350)}catch(_){}
 }
 </script>
 </body>
