@@ -27,8 +27,8 @@ Herkes hakkını doldurunca oyun biter. En iyi seti kimin topladığına **birli
 | | Adım | Ne yapıyorsun? |
 |:-:|---|---|
 | **1** | **Modu seç** | Arkadaş ortamı için **Genel**, okula özel içerik için **Üniversite**. |
-| **2** | **Kategori seç** | Yemek, futbol, ünlüler, ülkeler, diziler… Ya da kendi kategorini aç. |
-| **3** | **Paketi aç** | Pakete dokunduğun an oyun başlar ve paketten **rastgele 10 madde** gelir. |
+| **2** | **Kategori seç** | Yemek, futbol, ünlüler, ülkeler, diziler, müzik, video oyunları… Ya da kendi kategorini aç. |
+| **3** | **Paketi aç** | Pakete dokun ya da aynı kategoriden birkaç paketi birleştir; oyun başlar ve **rastgele 10 madde** gelir. |
 | **4** | **Teklif al, Sat'a bas** | Herkes teklifini sesli verir. Sunucu kazananı seçer, fiyatı girer ve **Sat**'a basar. |
 | **5** | **Sonuçlara bak** | Kim neyi kaça aldı, kimin ne kadar parası kaldı? Tartışma başlasın. |
 
@@ -37,8 +37,10 @@ Herkes hakkını doldurunca oyun biter. En iyi seti kimin topladığına **birli
 
 ## ✨ Özellikler
 
-- 🏷️ **Hazır paketler:** Yemekler, futbolcular, ünlüler, ülkeler, diziler, filmler, sosyal medya uygulamaları, araba markaları ve üniversitelere özel bölüm, fakülte ve mekân paketleri.
+- 🏷️ **Hazır paketler:** 15 genel kategoride 54, 8 üniversitede 24 olmak üzere toplam 78 hazır paket: yemekler ve fast food zincirleri, futbolcular ve teknik direktörler, ünlüler, ülkeler ve Türkiye şehirleri, diziler, filmler ve animasyon filmleri, müzik (Türk Pop, Türk Rap, Yabancı Sanatçılar, Efsane Türkçe Şarkılar), video oyunları (Oyunlar, Oyun Karakterleri, Konsollar ve Cihazlar), sosyal medya uygulamaları, araba markaları ve üniversitelere özel bölüm, fakülte ve mekân paketleri.
+- 🧩 **Paketleri birleştir (karma paket):** Kategori sayfasında **Paketleri birleştir** ile aynı kategorideki 2 ya da daha fazla paketi seçip **Karışık oyna** ile tek havuzdan oyna. Aynı isimli maddeler bir kez gelir. İstersen **Yeni paket olarak kaydet** ile `Karma: A + B` adıyla kalıcı bir paket oluşturabilirsin. Farklı kategorilerdeki paketler birleştirilemez.
 - 🎓 **Üniversite modu:** Okulunu seç, o okula özel paketlerle oyna. Listede yoksa kendin ekle.
+- 🪙 **Yazı tura / kura:** Her yeni oyunun başında kimin başlayacağı rastgele belirlenir: 2 yarışmacıda yazı tura parası, 3–4 yarışmacıda kura çekilir. Başlayan kişinin kartında **İlk sıra** rozeti görünür; oyun sırasında **Yazı tura** butonuyla tekrar atılabilir.
 - 😈 **Zorla ver:** Kötü bir maddeyi rakibine kakala. Parasını sen ödersin ama onun bir hakkı dolar.
 - 📝 **Tüm liste:** Açık artırma başlamadan oyundaki maddeleri gör, istemediğini çıkar ya da kendi maddeni yaz.
 - 🙈 **Gizli oyun:** Maddenin ismi yerine sadece ipucu görünür, isim satıştan sonra açılır.
@@ -112,6 +114,18 @@ Kalan haklarını 0₺'ye doldurabilirsin. Oyun hiçbir zaman takılmaz.
 <summary><b>Bir paketteki bilgi yanlış.</b></summary>
 <br>
 Paketi ✎ ile düzenleyip düzeltebilirsin. Düzeltmen sende kalıcı olur.
+</details>
+
+<details>
+<summary><b>Kim başlıyor?</b></summary>
+<br>
+Her yeni oyunun başında kimin başlayacağı rastgele belirlenir: 2 yarışmacıda yazı tura, 3–4 yarışmacıda kura çekilir. Başlayan kişinin kartında <b>İlk sıra</b> rozeti görünür; oyun sırasında <b>Yazı tura</b> butonuyla tekrar atılabilir.
+</details>
+
+<details>
+<summary><b>Farklı kategorilerden paketleri karıştırabilir miyim?</b></summary>
+<br>
+Hayır, yalnızca aynı kategori içindeki paketler birleştirilebilir. Kategori sayfasında <b>Paketleri birleştir</b> ile 2 ya da daha fazla paket seçip karışık oynayabilir ya da yeni bir paket olarak kaydedebilirsin.
 </details>
 
 ## 🛠️ Teknik bilgi
